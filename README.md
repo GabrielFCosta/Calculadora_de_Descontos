@@ -1,4 +1,4 @@
-## Calculadora-de-Descontos
+## Calculadora de Descontos
 
 #### Duas opções de cálculo:  
 > - Primeira opção calcula valor final dado um valor inicial e uma porcentagem de desconto.  
